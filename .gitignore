@@ -1,0 +1,45 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Local model weights & Hugging Face caches
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+models/
+.cache/
+huggingface/
+
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+secrets.toml
+
+# Backups, logs & temporary files
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
